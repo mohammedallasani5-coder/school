@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلومات المشروع - مدرستي الرقمية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            direction: rtl;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #1a5f7a;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .status-card {
+            background: linear-gradient(135deg, #1a5f7a, #16a085);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .status-card h3 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .status-card p {
+            opacity: 0.9;
+        }
+        .info-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-right: 4px solid #1a5f7a;
+        }
+        .info-section h2 {
+            color: #1a5f7a;
+            margin-bottom: 15px;
+        }
+        .info-section ul {
+            list-style: none;
+        }
+        .info-section li {
+            padding: 8px 0;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .info-section li:last-child {
+            border-bottom: none;
+        }
+        .info-section li::before {
+            content: "✓ ";
+            color: #16a085;
+            font-weight: bold;
+        }
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        .btn {
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        .btn-primary {
+            background: #1a5f7a;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #134b61;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .btn-secondary {
+            background: #f1c40f;
+            color: #2c3e50;
+        }
+        .btn-secondary:hover {
+            background: #f39c12;
+            transform: translateY(-3px);
+        }
+        .credentials {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #ffc107;
+            margin-top: 20px;
+        }
+        .credentials h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+        .cred-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .cred-item strong {
+            color: #1a5f7a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 مدرستي الرقمية</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 30px; font-size: 1.2rem;">
+            نظام إدارة مدرسي متكامل - جاهز للتشغيل
+        </p>
+
+        <div class="status-grid">
+            <div class="status-card">
+                <h3>26</h3>
+                <p>ملف PHP</p>
+            </div>
+            <div class="status-card">
+                <h3>8</h3>
+                <p>جداول قاعدة بيانات</p>
+            </div>
+            <div class="status-card">
+                <h3>6</h3>
+                <p>صفحات إدارية</p>
+            </div>
+            <div class="status-card">
+                <h3>100%</h3>
+                <p>جاهز للتشغيل</p>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>📋 المميزات الرئيسية</h2>
+            <ul>
+                <li>نظام تسجيل دخول آمن متعدد الأدوار (مدير، معلم، طالب)</li>
+                <li>لوحات تحكم مخصصة لكل نوع مستخدم</li>
+                <li>إدارة كاملة للطلاب (إضافة، تعديل، حذف) ⭐ جديد</li>
+                <li>إدارة كاملة للمعلمين والتخصصات ⭐ جديد</li>
+                <li>إدارة المواد الدراسية وربطها بالمعلمين ⭐ جديد</li>
+                <li>إدارة الأحداث والتقويم الأكاديمي ⭐ جديد</li>
+                <li>إدارة الأخبار والإعلانات</li>
+                <li>عرض المواد الدراسية والواجبات</li>
+                <li>نظام رسائل التواصل</li>
+                <li>معرض الأنشطة والفعاليات</li>
+                <li>خريطة Google Maps في صفحة الاتصال ⭐ جديد</li>
+                <li>تصميم متجاوب يعمل على جميع الأجهزة</li>
+                <li>حماية من XSS و SQL Injection</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>🗂️ هيكل الملفات</h2>
+            <ul>
+                <li>الصفحة الرئيسية (index.php)</li>
+                <li>صفحة تسجيل الدخول (login.php)</li>
+                <li>لوحة تحكم المدير (admin_dashboard.php)</li>
+                <li>لوحة تحكم المعلم (teacher_dashboard.php)</li>
+                <li>لوحة تحكم الطالب (student_dashboard.php)</li>
+                <li>صفحة الأخبار (news.php)</li>
+                <li>صفحة المواد الدراسية (subjects.php)</li>
+                <li>صفحة اتصل بنا (contact.php + خريطة Google Maps)</li>
+                <li>معرض الأنشطة (gallery.php)</li>
+                <li>صفحة عن المدرسة (about.php)</li>
+                <li style="color: #16a085; font-weight: bold;">⭐ إدارة الطلاب (admin/manage_students.php)</li>
+                <li style="color: #16a085; font-weight: bold;">⭐ إدارة المعلمين (admin/manage_teachers.php)</li>
+                <li style="color: #16a085; font-weight: bold;">⭐ إدارة المواد (admin/manage_subjects.php)</li>
+                <li style="color: #16a085; font-weight: bold;">⭐ إدارة الأحداث (admin/manage_events.php)</li>
+                <li>إدارة الأخبار (admin/manage_news.php)</li>
+                <li>عرض الرسائل (admin/view_messages.php)</li>
+            </ul>
+        </div>
+
+        <div class="credentials">
+            <h3>🔑 حسابات تجريبية للدخول</h3>
+            
+            <div class="cred-item">
+                <strong>المدير (محمد اللعساني):</strong><br>
+                البريد: admin@myschool.edu<br>
+                كلمة المرور: admin123
+            </div>
+            
+            <div class="cred-item">
+                <strong>المعلم:</strong><br>
+                البريد: ahmed@myschool.edu<br>
+                كلمة المرور: teacher123
+            </div>
+            
+            <div class="cred-item">
+                <strong>الطالب:</strong><br>
+                البريد: khaled@student.edu<br>
+                كلمة المرور: student123
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>⚙️ خطوات التشغيل</h2>
+            <ul>
+                <li>تثبيت XAMPP وتشغيل Apache و MySQL</li>
+                <li>نقل المشروع إلى مجلد htdocs</li>
+                <li>استيراد ملف database.sql في phpMyAdmin</li>
+                <li>فتح الموقع على http://localhost/school</li>
+            </ul>
+            <p style="margin-top: 15px; color: #856404; background: white; padding: 10px; border-radius: 5px;">
+                📖 للمزيد من التفاصيل، راجع ملف "دليل_التثبيت.txt" أو README.md
+            </p>
+        </div>
+
+        <div class="btn-container">
+            <a href="index.php" class="btn btn-primary">🏠 الذهاب للموقع</a>
+            <a href="login.php" class="btn btn-secondary">🔐 تسجيل الدخول</a>
+        </div>
+
+        <div style="margin-top: 30px; text-align: center; color: #999; font-size: 0.9rem;">
+            <p>تم التطوير بـ ❤️ باستخدام PHP, MySQL, CSS, JavaScript</p>
+            <p>© 2026 مدرستي الرقمية - جميع الحقوق محفوظة</p>
+        </div>
+    </div>
+</body>
+</html>
